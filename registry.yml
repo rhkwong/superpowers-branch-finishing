@@ -1,0 +1,28 @@
+author: obra
+license: MIT
+category: workflow
+stability: beta
+tags: [git, branching, merge, pull-request, worktree, completion]
+agents: [claude, cursor, windsurf, copilot]
+languages: [any]
+min_symposia_version: ">=0.5.0"
+
+when_to_use: completing a feature branch, merging work back to main, creating pull requests, discarding experimental branches, cleaning up worktrees after development
+
+not_when: still actively implementing features, tests are failing and not yet fixed
+
+scenarios:
+  - Feature implementation is done and developer needs to merge or PR the work
+  - Developer wants structured guidance on cleanup after completing tasks in a worktree
+  - Team wants consistent PR creation with summary and test plan sections
+
+problems:
+  - Agents merge code without verifying tests pass on the merged result
+  - Agents ask open-ended "what next?" questions instead of presenting concrete options
+  - Agents clean up worktrees prematurely when the PR branch still needs to be available
+  - Discards happen without confirmation, causing accidental data loss
+
+depends_on: []
+complements: [superpowers-git-worktrees]
+conflicts_with: []
+supersedes: null

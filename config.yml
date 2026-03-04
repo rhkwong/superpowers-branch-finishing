@@ -1,0 +1,16 @@
+name: superpowers-branch-finishing
+version: 1.0.0
+description: Guide completion of a development branch by verifying tests and presenting structured options for merge, PR, or cleanup
+files:
+  - path: files/QUICK_REFERENCE.md
+    dest: .claude/docs/superpowers-branch-finishing/QUICK_REFERENCE.md
+instructions:
+  - targets:
+      claude: CLAUDE.md
+      cursor: .cursorrules
+      copilot: .github/copilot-instructions.md
+      default: AGENTS.md
+    content: |
+      ## Finishing a Development Branch
+
+      When implementation is complete and tests pass, use the finishing-a-development-branch skill to guide branch completion. See `.claude/docs/superpowers-branch-finishing/QUICK_REFERENCE.md` for the full workflow, decision table, and options for merge, PR, or cleanup.
